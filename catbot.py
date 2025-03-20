@@ -16,6 +16,8 @@ from typing import AsyncIterable
 import fastapi_poe as fp
 from modal import App, Image, asgi_app
 
+import utils.transport
+import utils.session
 # TODO: set your bot access key and bot name for full functionality
 # see https://creator.poe.com/docs/quick-start#configuring-the-access-credentials
 bot_access_key = os.getenv("POE_ACCESS_KEY")
